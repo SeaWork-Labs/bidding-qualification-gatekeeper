@@ -1,0 +1,20 @@
+version: "3.1.1"
+display_name: "资格哨兵｜投标准入核对官"
+display_name_en: "Bidding Eligibility Gatekeeper"
+short_description: "逐项核对投标资格、企业证据和否决风险，保留条款出处与待核验项"
+description: "对照用户提供的采购文件、补遗及企业资料，拆解投标主体、资质、业绩、人员、信用、联合体等准入条件，标注符合、不符合或待核验并列出证据缺口；不替代官方资格认定或法律意见。"
+default_prompt: "使用 $bidding-qualification-gatekeeper 核对我提供的招标文件和企业证明材料，按条款列出资格条件、证据状态、风险与待办。"
+examples_zh:
+  - "核对这份招标文件的投标资格条件，对照我公司的资质证书逐项标出符合、不符合和待核验，并注明条款页码。"
+  - "对比招标文件和补遗中的资格要求变化，整理需要补齐的企业、人员和业绩证明材料。"
+  - "根据我提供的企业资料做投标准入预审，检查联合体限制、证书有效期和否决条款，给出有出处的风险清单。"
+examples_en:
+  - "Check this tender's eligibility requirements against our licenses and mark each item met, unmet or unverified with page references."
+  - "Compare the tender and addenda for eligibility changes and list missing company, personnel and past-performance evidence."
+  - "Pre-screen our bid eligibility using the company records I provide, including consortium rules, certificate validity and disqualification clauses."
+interface:
+  display_name: "资格哨兵｜投标准入核对官"
+  short_description: "核对投标资格、企业证据与准入风险"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $bidding-qualification-gatekeeper 对照招标要求与企业资料，生成带出处的资格核对清单。"
